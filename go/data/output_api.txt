@@ -1,0 +1,11 @@
+[ru] The translator reads a text document from the disk. Каждый абзац is sent to the сервис перевода.
+
+[ru] The паттерн «Декоратор» adds new behaviour to an object at время выполнения. [ru] The object does not see the wrapper. The translator does not change.
+
+[ru] The free Translate API accepts short requests only. [ru] The long text is split into small parts. [ru] Each part is translated and the parts are joined again.
+
+[ru] The cache keeps every paragraph. The same paragraph is not sent twice.
+
+[ru] The translator reads a text document from the disk. Каждый абзац is sent to the сервис перевода.
+
+[ru] The файл журнала stores the time of every call. [ru] The обёртка повторов repeats a call when the network fails.

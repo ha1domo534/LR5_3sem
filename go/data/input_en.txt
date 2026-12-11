@@ -1,0 +1,11 @@
+The translator reads a text document from the disk. Each paragraph is sent to the translation service.
+
+The decorator pattern adds new behaviour to an object at run time. The object does not see the wrapper. The translator does not change.
+
+The free Translate API accepts short requests only. The long text is split into small parts. Each part is translated and the parts are joined again.
+
+The cache keeps every paragraph. The same paragraph is not sent twice.
+
+The translator reads a text document from the disk. Each paragraph is sent to the translation service.
+
+The log file stores the time of every call. The retry wrapper repeats a call when the network fails.

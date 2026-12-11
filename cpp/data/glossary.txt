@@ -1,0 +1,8 @@
+# Термины, которые должны переводиться одинаково во всём документе
+decorator pattern = паттерн «Декоратор»
+Translate API = Translate API
+log file = файл журнала
+run time = время выполнения
+translation service = сервис перевода
+retry wrapper = обёртка повторов
+each paragraph = каждый абзац
